@@ -1,0 +1,14 @@
+{
+  "name": "voice-task-tracker",
+  "version": "1.0.0",
+  "description": "Voice-Enabled Task Tracker with AI",
+  "private": true,
+  "keywords": ["task-tracker", "voice", "ai", "vercel"],
+  "author": "",
+  "license": "ISC",
+  "scripts": {
+    "build": "npm install --prefix frontend --legacy-peer-deps && npm run build --prefix frontend",
+    "install:frontend": "npm install --prefix frontend --legacy-peer-deps",
+    "install:backend": "npm install --prefix backend --legacy-peer-deps"
+  }
+}
